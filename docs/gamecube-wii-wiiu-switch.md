@@ -52,6 +52,10 @@ Este guia reúne **todos os projetos de Ports Nativos, Recompilações Estática
 | **Paper Mario: The Thousand-Year Door** | [**doldecomp/ttyd**](https://github.com/doldecomp/ttyd) | GameCube | `Em dev` **Descompilação avançada** | `Nativo PT-BR` **Tradução PT-BR Completa** (GC por *SBraz Gamer* e Switch) |
 | **Mario Kart: Double Dash!!** | [**doldecomp/mkdd**](https://github.com/doldecomp/mkdd) | GameCube | `Em dev` **Descompilação em andamento** | `Nativo PT-BR` Possui tradução PT-BR na ISO |
 | **Star Fox Adventures** | [**SFA-Decomp**](https://github.com/zcanann/SFA-Decomp) | GameCube | `Em dev` **Descompilação em andamento** | `Nativo PT-BR` Possui tradução PT-BR na ISO |
+| **Pokémon XD: Gale of Darkness** | [**Pokemon-XD-PC-Port** (`imyourhuckleberryponcho`)](https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port) | GameCube | `Jogável` **(Release v0.8.16 Windows, Linux, macOS e Android)** | `Inglês / Arcade` Em inglês |
+| **Sonic Riders** | [**sonic-riders-recomp** (`teclilla18/sonic-riders-recomp`)](https://github.com/teclilla18/sonic-riders-recomp) | GameCube | `Jogável` **(Release v0.12.1) — Multiplayer Online Crossplay!** | `Inglês / Arcade` Corrida Arcade |
+| **Wario World & The SpongeBob SquarePants Movie** | [**wario-world-recomp** (`BigSnek9`)](https://github.com/BigSnek9/wario-world-recomp) / [**TSSM Dehydrated** (`aidp2/tssm-ports`)](https://github.com/aidp2/tssm-ports) | GameCube | `Jogável` **Jogáveis (`v1.1` / `0.9.8`)** | `Inglês / Arcade` Em inglês |
+| **Wario Land: Shake It!, PokéPark 2 & Harvest Moon: Animal Parade** | [**WarioRecomp**](https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC) / [**WondersBeyondRecomp**](https://github.com/eliasm4r/WondersBeyondRecomp) / [**HarvestMoonAnimalParadeRecomp**](https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp) | Wii | `Jogável` **Jogáveis (Windows & Linux)** | `Inglês / Arcade` Em inglês |
 
 ---
 
@@ -79,6 +83,19 @@ Todos os projetos de ports nativos, recompilações estáticas, descompilações
 | **Super Smash Bros. Brawl / Project+** | [**Project+ (P+)** (`projectplusgame.com`)](https://projectplusgame.com/)<br>[**Project-Plus Repo**](https://github.com/projectplus/Project-Plus) | Wii (`RSBE01`) | Standalone PC Launcher com Rollback Netcode integrado | `Jogável` — Equilíbrio competitivo profissional, física aprimorada, online rollback | `Patch PT-BR` Jogo arcade de luta focado em gameplay |
 | **Super Smash Bros. for Wii U (Smash 4)** | [**Smash 4 PC Standalone Setup**](https://github.com/cemu-project/Cemu) | Wii U | Standalone x64 com Async Shaders, 4K/Ultrawide e Mods | `Jogável` — 60 FPS 4K, suporte completo a controles de GameCube | `Nativo PT-BR` Menus e nomes de lutadores traduzidos |
 | **Super Smash Bros. 64** | [**BattleShip** (`JRickey/BattleShip`)](https://github.com/JRickey/BattleShip)<br>[**smash64r** (`zestydevy/smash64r`)](https://github.com/zestydevy/smash64r)<br>[**ssb-decomp-re**](https://github.com/VetriTheRetri/ssb-decomp-re) | Nintendo 64 | Port Nativo via `libultraship` (`BattleShip`) e Recompilação Estática `N64Recomp` + `RT64` | `Jogável` — Widescreen 16:9/21:9, 60+ FPS, Ray Tracing opcional, input nativo | `Nativo PT-BR` Compatível com a tradução PT-BR da ROM de N64 |
+
+### Novos Destaques de Nintendo Switch 1 & 2
+
+| Jogo | Projeto & Link GitHub | Plataforma | Status Atual | Suporte a PT-BR |
+| :--- | :--- | :--- | :--- | :--- |
+| **Super Mario Odyssey** | [**Super Odyssey PC Recomp** (`Simon3Sarkis/super-odyssey-pc-recomp`)](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) | Switch | `Jogável` **(Release v1.2.5 Windows, Linux e macOS — Sucessor oficial do `smo-recomp`)** | `Nativo PT-BR` **100% Nativo Oficial (Menus e Legendas em PT-BR!)** |
+| **Mario Strikers: Battle League** | [**strikers-recomp** (`MTG9T4/strikers-recomp`)](https://github.com/MTG9T4/strikers-recomp) | Switch | `Jogável` **(Release v0.2.3 Windows x64 — Ultrawide)** | `Nativo PT-BR` **100% Nativo Oficial (Nintendo PT-BR)** |
+| **Animal Crossing: New Horizons** | [**Project Dodo** (`Nycolazs/ProjectDodo`)](https://github.com/Nycolazs/ProjectDodo) | Switch | `Jogável` **(Release v0.12.1 Windows, Linux, macOS e Android)** | `Mod PT-BR` **Mod PT-BR da Comunidade (LayeredFS)** |
+| **Pokémon Legends: Arceus** | [**Arceuszada** (`CarlosExabyte/Arceuszada`)](https://github.com/CarlosExabyte/Arceuszada) | Switch | `Jogável` **(Release v1.2.3 Windows)** | `Mod PT-BR` **Mod PT-BR Completo (`TeamXeno`)** |
+| **Fire Emblem Engage** | [**Engage PC Recomp** (`imalti0r/engage-pc-recomp`)](https://github.com/imalti0r/engage-pc-recomp) | Switch | `Jogável` **(Alpha `0.1.0-alpha.16` Windows — v2.0.0)** | `Mod PT-BR` **Mod PT-BR Completo (`PKG Traduções`)** |
+| **Yo-kai Watch 4++** | [**YW4Recomp** (`ILFforever/YW4Recomp`)](https://github.com/ILFforever/YW4Recomp) | Switch | `Jogável` **(Launcher v1.7.1 — 4K, Ultrawide, DLSS/FSR, Online)** | `Inglês / Arcade` Em inglês / Patch EN |
+| **Splatoon Raiders** | [**SPR Recomp** (`Elie-0066/SPR-Recomp-Project`)](https://github.com/Elie-0066/SPR-Recomp-Project) | Switch 2 | `Jogável` **(Release v0.2.6 Windows e Linux)** | `Inglês / Arcade` Em inglês |
+| **MUA 3, ARMS, New Pokémon Snap & MLB The Show 26** | [**MUA3-Recomp**](https://github.com/VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp) / [**Arms-Rearmed**](https://github.com/VirtuaQuest/Arms-Rearmed) / [**Snap Recomp**](https://github.com/finalpantasy/new-pokemon-snap-recomp) / [**Fastball**](https://github.com/sam110411/fastball) | Switch | `Jogável` **Jogáveis (Windows x64)** | `Inglês / Arcade` Em inglês |
 
 ---
 

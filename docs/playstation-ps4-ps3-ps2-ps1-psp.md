@@ -34,6 +34,9 @@ Como o PS4 utiliza arquitetura **x86-64** (a mesma dos PCs modernos), projetos r
 | **Shadow of the Colossus (Remake)** | [**ShadowOfTheColossus-PC** (`AjncSystem/ShadowOfTheColossus-PC`)](https://github.com/AjncSystem/ShadowOfTheColossus-PC) | `Jogável` **(Beta)** — Vulkan 1.3 nativo no Windows 10/11 | Dump legal `CUSA08809` v1.00 | `Nativo PT-BR` **100% Nativo Oficial (Legendas e Menus em PT-BR!)** |
 | **Deception IV: The Nightmare Princess** | [**Deception-IV-Recomp** (`rcostanza`)](https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp) | `Jogável` **(`v0.1` Windows/Linux)** | Dump legal de PS4 | `Inglês / Arcade` Em inglês/japonês |
 | **MediEvil (Remake 2019)** | [**medievil_2019_pc_port** (`bc160201983/medievil_2019_pc_port`)](https://github.com/bc160201983/medievil_2019_pc_port) | `Jogável` — Port para PC do remake de 2019 | Dump legal do jogo de PS4 | `Nativo PT-BR` **100% Nativo Oficial (Dublagem e Legendas em PT-BR!)** |
+| **Astro Bot (2024)** | [**AstroHybrid** (`imnotsharingmyname/pcportastrobot`)](https://github.com/imnotsharingmyname/pcportastrobot) | `Jogável` **(Release v1.2.36 Windows/Linux)** — 60+ FPS, NVIDIA DLSS | Dump legal de *Astro Bot* (PS5 `PPSA21567`) | `Nativo PT-BR` **Dublado PT-BR (100% Oficial Sony — Áudio e Legendas!)** |
+| **LittleBigPlanet 3** | [**LBPPC** (`emurphy04/LBPPC`)](https://github.com/emurphy04/LBPPC) | `Jogável` **(Release v0.2.0 Windows)** — Com servidores online restaurados! | Dump legal de PS4 | `Nativo PT-BR` **Dublado PT-BR (100% Oficial Sony + Servidores Online!)** |
+| **Demon's Souls (PS3) & ModNation Racers (PS3)** | [**Soulbrandt** (`JonathanDC64/Soulbrandt`)](https://github.com/JonathanDC64/Soulbrandt) / [**ModNation Racers PC** (`quackmeansquack/mnr-pc-public`)](https://github.com/quackmeansquack/mnr-pc-public) | `Jogável` **Jogáveis (`Soulbrandt` v0.2.1 Win/Linux/macOS; `mnr-pc-public` Win/Linux)** | Dump legal de PS3 | `Patch PT-BR` Demon's Souls possui tradução PT-BR completa; MNR em inglês |
 
 ---
 
@@ -82,6 +85,9 @@ Como o PS4 utiliza arquitetura **x86-64** (a mesma dos PCs modernos), projetos r
 | **GTA III, Vice City & San Andreas** | [**re3 / reVC** (`Cai1Hsu/re3`)](https://github.com/Cai1Hsu/re3) | Ports Nativos | `Jogável` **100% Jogáveis** | `Nativo PT-BR` **Traduções e Dublagens PT-BR** completas! |
 | **The Simpsons: Hit & Run** | [**Donut Team Mod Launcher**](https://donutteam.com/downloads/4/) | Engine Rewrite | `Jogável` | `Nativo PT-BR` **Tradução e Dublagem PT-BR** completas! |
 | **Tony Hawk's Underground / Wasteland** | [**THUG Pro**](https://thugpro.com) | Overhaul Nativo PC | `Jogável` **(Online, 60+ FPS, 4K)** | `Patch PT-BR` Compatível com traduções PT-BR de PC |
+| **Clock Tower 3** | [**ClockTower3Recompiled** (`LegendarySavageGamer/ClockTower3Recompiled`)](https://github.com/LegendarySavageGamer/ClockTower3Recompiled) | Recomp (`MIPS -> C++`) | `Jogável` **(Release 1.4.0 Windows x64)** | `Patch PT-BR` **Tradução PT-BR Completa Disponível na ISO!** |
+| **Transformers (2004 / Armada)** | [**transformers-armada-recomp** (`kayliox/transformers-armada-recomp`)](https://github.com/kayliox/transformers-armada-recomp) | Recomp | `Jogável` **(Release v1.0.3 Windows/Linux)** — Ultrawide 21:9 | `Inglês / Arcade` Em inglês |
+| **Soulcalibur III, War of the Monsters & Twisted Metal: Black** | [**SoulCaliburIII_Recomp**](https://github.com/TheBozos/SoulCaliburIII_Recomp) / [**War_of_the_Monsters_recomp**](https://github.com/yanm1103/War_of_the_Monsters_recomp) / [**TMB_Recomp**](https://github.com/TheBozos/TMB_Recomp) | Recomp (`BozoEngine` / `PS2Recomp`) | `Jogável` **Jogáveis (Windows & Linux)** | `Inglês / Arcade` Luta / Combate Veicular Arcade |
 
 ---
 
@@ -130,6 +136,7 @@ Como o PS4 utiliza arquitetura **x86-64** (a mesma dos PCs modernos), projetos r
 | **WipEout (1995)** | [**wipeout-rewrite** (`phoboslab/wipeout-rewrite`)](https://github.com/phoboslab/wipeout-rewrite) | `Jogável` **100% Completo (Release)** | `Inglês / Arcade` Corrida Arcade |
 | **Metal Gear Solid (MGS 1)** | [**mgs_reversing** (`FoxdieTeam/mgs_reversing`)](https://github.com/FoxdieTeam/mgs_reversing) | `Em dev` **Quase 100% Descompilado** | `Nativo PT-BR` Possui tradução e dublagem PT-BR (PS1 e PC) |
 | **Final Fantasy VII, VIII e IX** | [**FFNx** (`julianxhokaxhiu/FFNx`)](https://github.com/julianxhokaxhiu/FFNx) & [**Memoria** (`Albeoris/Memoria`)](https://github.com/Albeoris/Memoria) | `Jogável` **100% Completos (60/120 FPS, 4K, Widescreen)** | `Nativo PT-BR` **Traduções PT-BR completas** via *7th Heaven* e *Memoria Mod Manager* |
+| **Castlevania Chronicles** | [**castlevania-chronicles-recomp** (`Spicywonda/castlevania-chronicles-recomp`)](https://github.com/Spicywonda/castlevania-chronicles-recomp) | `Jogável` **(Release v0.3.11 Windows/Linux/macOS)** | `Inglês / Arcade` Em inglês |
 
 ---
 
@@ -143,3 +150,5 @@ Como o PS4 utiliza arquitetura **x86-64** (a mesma dos PCs modernos), projetos r
 | **Fate/unlimited codes** | [**fuc-recomp** (`elprogramadorloco-arch/fuc-recomp`)](https://github.com/elprogramadorloco-arch/fuc-recomp) | `Jogável` **(Release v0.0.5)** | `Inglês / Arcade` Em inglês |
 | **Monster Hunter Freedom Unite** | [**FreedomUniteRecomp** (`PateeerQ/FreedomUniteRecomp`)](https://github.com/PateeerQ/FreedomUniteRecomp) | `Jogável` **(`v0.4.7`)** — Cross-platform Multiplayer Windows/Android | `Patch PT-BR` **Tradução PT-BR Completa** na ISO de PSP |
 | **God of War: Chains of Olympus & Ghost of Sparta** | [**psp-web-recomp** (`snuri00/psp-web-recomp`)](https://github.com/snuri00/psp-web-recomp) / [**Yakumo** (`TeamGDB/Yakumo`)](https://github.com/TeamGDB/Yakumo) | `Experimental` **Experimental / Em progresso** | `Patch PT-BR` **ISO PT-BR** — Ambos possuem tradução e dublagem PT-BR na ISO de PSP |
+| **Valkyria Chronicles II & III** | [**Gallian Chronicles** (`amritadyne/gallian-chronicles`)](https://github.com/amritadyne/gallian-chronicles) | `Jogável` **(Release v1.0.2 Windows x64)** — Launcher unificado para os 2 jogos | `Inglês / Arcade` Em inglês (suporta patch EN de VC3) |
+| **Star Wars Battlefront: Renegade Squadron** | [**StarWars-RenegadeSquadron-PC** (`GTTeancum/StarWars-RenegadeSquadron-PC`)](https://github.com/GTTeancum/StarWars-RenegadeSquadron-PC) | `Jogável` **(Release v0.9.2 Windows x64)** | `Inglês / Arcade` Em inglês |

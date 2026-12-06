@@ -932,7 +932,7 @@
 
     function getPlatformDotClass(platform) {
       const p = (platform || '').toLowerCase();
-      if (p.includes('ps1') || p.includes('ps2') || p.includes('ps3') || p.includes('ps4') || p.includes('psp')) return 'dot-ps';
+      if (p.includes('ps1') || p.includes('ps2') || p.includes('ps3') || p.includes('ps4') || p.includes('ps5') || p.includes('psp')) return 'dot-ps';
       if (p.includes('xbox')) return 'dot-xbox';
       if (['switch', 'wii', 'gamecube', 'n64', 'snes', 'nes', 'gba', 'gbc', 'game boy', 'ds', '3ds', 'virtual boy', 'genesis', 'saturn', 'dreamcast', 'mega drive'].some(k => p.includes(k))) return 'dot-nintendo';
       return 'dot-pc';
