@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Cat%C3%A1logo-563%20Jogos-18181b?style=flat-square&labelColor=09090b" alt="563 Jogos Catalogados">
+  <img src="https://img.shields.io/badge/Cat%C3%A1logo-564%20Jogos-18181b?style=flat-square&labelColor=09090b" alt="564 Jogos Catalogados">
   <img src="https://img.shields.io/badge/Plataformas-Windows%20%26%20Linux-18181b?style=flat-square&labelColor=09090b" alt="Windows e Linux">
   <img src="https://img.shields.io/badge/Launcher-PortsPC.exe%20(43%20KB)-10b981?style=flat-square&labelColor=09090b" alt="PortsPC.exe 43 KB">
   <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Guia%20PT--BR-18181b?style=flat-square&labelColor=09090b" alt="Guia PT-BR">
 </p>
 
 <p align="center">
-  Catálogo comunitário com <strong>563 ports nativos de console para PC, recompilações estáticas, descompilações e source ports</strong>, focado em <strong>Windows</strong> e <strong>Linux / Steam Deck</strong> com mapeamento completo de traduções e dublagens em <strong>Português Brasileiro (PT-BR)</strong>.
+  Catálogo comunitário com <strong>564 ports nativos de console para PC, recompilações estáticas, descompilações e source ports</strong>, focado em <strong>Windows</strong> e <strong>Linux / Steam Deck</strong> com mapeamento completo de traduções e dublagens em <strong>Português Brasileiro (PT-BR)</strong>.
 </p>
 
 > **Economia de Espaço em Disco:** Este repositório ocupa menos de **2 MB** no disco. O launcher **`PortsPC.exe`** baixa apenas o port selecionado direto do GitHub para `F:\Jogos\PortsPC\<Jogo>`, extrai os arquivos e **apaga o `.zip` temporário imediatamente**.
@@ -53,7 +53,7 @@
 
 ---
 
-# Tabela Mestra Completa (563 Jogos Catalogados)
+# Tabela Mestra Completa (564 Jogos Catalogados)
 
 ## 1. PlayStation 4, PlayStation 3, PlayStation 2, PlayStation 1 & PSP (128 jogos)
 
@@ -349,7 +349,7 @@
 
 ---
 
-## 3. GameCube, Wii, Wii U & Nintendo Switch 1/2 (68 jogos)
+## 3. GameCube, Wii, Wii U & Nintendo Switch 1/2 (69 jogos)
 
 | Jogo | Port Nativo / Projeto Definitivo | Plataforma | Status PT-BR | Como Ativar / Requisitos |
 | :--- | :--- | :--- | :--- | :--- |
@@ -388,7 +388,8 @@
 | **Metroid Dread** | [**Metroid Dread Recompiled (Switch Native PC)**](https://github.com/yozander2009-stack/Metroid-Dread-Recomp) | `Nintendo Switch` | `Patch PT-BR` **Tradução e Dublagem PT-BR Completas no GameBanana!** | Compatível com os mods de legendas e dublagem brasileira completa da E.M.M.I. / ADAM no GameBanana! ([Link PT-BR](https://gamebanana.com/games/14373)) |
 | **Eternal Darkness: Sanity's Requiem** | [**Eternal Darkness: Sanity's Requiem Recompiled**](https://github.com/griches/EternalDarknessRecomp) | `GameCube` | `Patch PT-BR` **Tradução PT-BR 100% Completa Disponível!** | Terror psicológico clássico da Silicon Knights nativo no PC com suporte à tradução PT-BR. ([Link PT-BR](https://github.com/griches/EternalDarknessRecomp/releases)) |
 | **Super Paper Mario** | [**NewSuperPaperBros (Super Paper Mario Wii Recompiled)**](https://github.com/josiahg2502-glitch/NewSuperPaperBros) | `Wii` | `Patch PT-BR` **Tradução PT-BR 100% Completa!** | Compatível com a tradução PT-BR completa de Super Paper Mario. ([Link PT-BR](https://github.com/josiahg2502-glitch/NewSuperPaperBros/releases)) |
-| **Super Mario Bros. Wonder** | [**Super Mario Bros. Wonder Recompiled (SMW Switch PC)**](https://github.com/iHaiDeeZ/SMW) | `Nintendo Switch` | `Nativo PT-BR` **100% Nativo Oficial (Dublado e Legendado em PT-BR pela Nintendo!)** | Já traz a maravilhosa dublagem oficial das Flores Falantes em Português do Brasil nativamente! ([Link PT-BR](https://github.com/iHaiDeeZ/SMW/releases)) |
+| **Super Mario Bros. Wonder** | [**SuperWonders (Super Mario Bros. Wonder Switch PC Recomp)**](https://github.com/vfjoo888/SuperWonders) | `Nintendo Switch` | `Nativo PT-BR` **100% Nativo Oficial (Dublado e Legendado em PT-BR pela Nintendo!)** | Recompilação estática nativa Windows/Linux x64 (v1.0.0 e v1.2.1): Vulkan NVN, até 240 FPS, ultrawide 21:9/32:9, HDR, FSR 1, shaders pré-compilados e dublagem oficial das Flores Falantes em PT-BR. ([Release](https://github.com/vfjoo888/SuperWonders/releases)) |
+| **Super Mario Bros. Wonder — Switch 2 Edition** | [**Wondershot (Super Mario Bros. Wonder Switch 2 Edition PC)**](https://github.com/Kendoismebutmaybenot/wondershot) | `Switch 2` | `Nativo PT-BR` **100% Nativo Oficial (Dublado e Legendado em PT-BR pela Nintendo!)** | Recompilação estática nativa da Switch 2 Edition (sobre Longshot), incluindo *Meetup in Bellabel Park*, 120/240 FPS, HDR RenoDX, co-op local 2–4 jogadores e online experimental. Aceita `exefs`/`romfs` ou `.nup`. ([Release](https://github.com/Kendoismebutmaybenot/wondershot/releases)) |
 | **TotK Recomp** | [**TotK Recomp**](https://github.com/valentderah/totk-pc-recomp/releases) | `Switch` | `Nativo PT-BR` **100% Oficial Nativo + Dublagem da Comunidade!** | A atualização oficial do Switch v1.2.0+ inclui Português Brasileiro (menus e legendas). Além disso, há o mod completo de dublagem PT-BR da comunidade para Tears of the Kingdom no GameBanana. ([Link PT-BR](https://gamebanana.com/mods/453229)) |
 | **Monster Hunter Generations Ultimate** | [**Monster Hunter Generations Ultimate (MHGU Recomp)**](https://github.com/morerokk/MHGURecomp/releases) | `Switch` | `Patch PT-BR` **Tradução PT-BR da Comunidade Disponível!** | Monster Hunter Generations Ultimate possui mod de tradução dos diálogos, armas e itens para Português Brasileiro. ([Link PT-BR](https://gamebanana.com)) |
 | **Tekken Tag Tournament 2 Wii U Edition** | [**Tekken Tag Tournament 2 Wii U Edition**](https://github.com/Petexy/Tekken-Tag-2-Ultimate-Edition/releases) | `Wii U` | `Inglês / Arcade` **Luta Arcade / Textos Mínimos** | Tekken Tag Tournament 2 focado em combate competitivo e golpes, menus intuitivos. ([Link PT-BR](https://github.com/Petexy/Tekken-Tag-2-Ultimate-Edition)) |
