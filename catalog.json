@@ -10094,5 +10094,21 @@
     "ptbr_status": "Em Inglês / Ação Tática",
     "ptbr_details": "Reimplementação C++20/SDL2 da engine de Crusader: No Regret (em desenvolvimento ativo).",
     "ptbr_url": "https://github.com/sebsebseb1982/crusader-no-regret-decomp/releases"
+  },
+  {
+    "id": "super-mario-galaxy-2-native",
+    "name": "Super Mario Galaxy 2 Native PC (wii-recomp)",
+    "game": "Super Mario Galaxy 2",
+    "platform": "Wii",
+    "category": "GameCube, Wii, Wii U & Switch",
+    "github_repo": "SirWinstonChurchillTheFirst/super-mario-galaxy-2-native",
+    "website": "https://github.com/SirWinstonChurchillTheFirst/super-mario-galaxy-2-native",
+    "asset_regex": ".*(win|windows|x64|galaxy).*\\.(zip|7z|exe)$",
+    "windows": true,
+    "linux": true,
+    "requires": "ISO/RVZ/WBFS legítima de Super Mario Galaxy 2 (Wii, testado na PAL SB4P01); setup local via setup-windows.ps1 (MSYS2/Python/Git + Vulkan + CPU AVX2)",
+    "ptbr_status": "Tradução PT-BR na ISO (Brazilian Warriors / Beta)",
+    "ptbr_details": "Recompilação estática PowerPC -> C (wii-recomp / Vulkan) para Windows e Linux em beta inicial (inicia e roda gameplay em 60 FPS via setup local; ainda sem release pré-compilada). Testado na ISO PAL SB4P01; tradução PT-BR dos Brazilian Warriors mira a versão USA SB4E01. Alternativas de decompilação WIP: Garigari (SMGCommunity/Garigari) e Supernova D3D12 (Dxrmy/Supernova).",
+    "ptbr_url": "https://github.com/SirWinstonChurchillTheFirst/super-mario-galaxy-2-native"
   }
 ]

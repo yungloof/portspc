@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Cat%C3%A1logo-631%20Jogos-18181b?style=flat-square&labelColor=09090b" alt="631 Jogos Catalogados">
+  <img src="https://img.shields.io/badge/Cat%C3%A1logo-632%20Jogos-18181b?style=flat-square&labelColor=09090b" alt="632 Jogos Catalogados">
   <img src="https://img.shields.io/badge/Plataformas-Windows%20%26%20Linux-18181b?style=flat-square&labelColor=09090b" alt="Windows e Linux">
   <img src="https://img.shields.io/badge/Launcher-PortsPC.exe%20(43%20KB)-10b981?style=flat-square&labelColor=09090b" alt="PortsPC.exe 43 KB">
   <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Guia%20PT--BR-18181b?style=flat-square&labelColor=09090b" alt="Guia PT-BR">
 </p>
 
 <p align="center">
-  Catálogo comunitário com <strong>631 ports nativos de console para PC, recompilações estáticas, descompilações e source ports</strong>, focado em <strong>Windows</strong> e <strong>Linux / Steam Deck</strong> com mapeamento completo de traduções e dublagens em <strong>Português Brasileiro (PT-BR)</strong>.
+  Catálogo comunitário com <strong>632 ports nativos de console para PC, recompilações estáticas, descompilações e source ports</strong>, focado em <strong>Windows</strong> e <strong>Linux / Steam Deck</strong> com mapeamento completo de traduções e dublagens em <strong>Português Brasileiro (PT-BR)</strong>.
 </p>
 
 > **Economia de Espaço em Disco:** Este repositório ocupa menos de **2 MB** no disco. O launcher **`PortsPC.exe`** baixa apenas o port selecionado direto do GitHub para `F:\Jogos\PortsPC\<Jogo>`, extrai os arquivos e **apaga o `.zip` temporário imediatamente**.
@@ -53,7 +53,7 @@
 
 ---
 
-# Tabela Mestra Completa (631 Jogos Catalogados)
+# Tabela Mestra Completa (632 Jogos Catalogados)
 
 ## 1. PlayStation 4, PlayStation 3, PlayStation 2, PlayStation 1 & PSP (139 jogos)
 
@@ -378,7 +378,7 @@
 
 ---
 
-## 3. GameCube, Wii, Wii U & Nintendo Switch 1/2 (85 jogos)
+## 3. GameCube, Wii, Wii U & Nintendo Switch 1/2 (86 jogos)
 
 | Jogo | Port Nativo / Projeto Definitivo | Plataforma | Status PT-BR | Como Ativar / Requisitos |
 | :--- | :--- | :--- | :--- | :--- |
@@ -391,6 +391,7 @@
 | **The Legend of Zelda: The Wind Waker (GC)** | [**BlueWake (Zelda: The Wind Waker GameCube PC Port)**](https://github.com/chrissotraidis/bluewake) | `GameCube` | `Patch PT-BR` **Tradução PT-BR Completa na ISO** | Build nativa para Windows construída sobre a descompilação zeldaret/tww. ([Link PT-BR](https://github.com/chrissotraidis/bluewake/releases)) |
 | **The Legend of Zelda: Link's Awakening (Remake)** | [**LASRecomp (Zelda: Link's Awakening Switch PC Port)**](https://github.com/peiikai/LASRecomp) | `Switch` | `Patch PT-BR` **Tradução PT-BR Completa disponível!** | Recompilação estática nativa ARM64 -> x86-64 sem emulador. ([Link PT-BR](https://github.com/peiikai/LASRecomp/releases)) |
 | **Super Mario Galaxy** | [**Nebula (Super Mario Galaxy PC Port)**](https://github.com/keepvaibin/nebula) | `Wii` | `Patch PT-BR` **Tradução PT-BR 100% Completa (Brazilian Warriors)!** | Suporta até 16x resolução, 60 FPS, Ultrawide 32:9, FSR 1 e controles de PC; compatível com a ISO traduzida PT-BR. ([Link PT-BR](https://github.com/keepvaibin/nebula/releases)) |
+| **Super Mario Galaxy 2** | [**`super-mario-galaxy-2-native` (`wii-recomp`)**](https://github.com/SirWinstonChurchillTheFirst/super-mario-galaxy-2-native) | `Wii` | `Patch PT-BR` **Tradução PT-BR na ISO (Brazilian Warriors / Beta)** | Recompilação estática beta PowerPC -> C (Windows/Linux Vulkan via `setup-windows.ps1`, sem release pronta ainda; testado em `SB4P01`). Decomps WIP: [`Garigari`](https://github.com/SMGCommunity/Garigari) e [`Supernova`](https://github.com/Dxrmy/Supernova). ([Repo](https://github.com/SirWinstonChurchillTheFirst/super-mario-galaxy-2-native)) |
 | **Super Mario Sunshine** | [**SunPad / sms-pc-port (Super Mario Sunshine PC)**](https://github.com/chasem-dev/sms-pc-port) | `GameCube` | `Patch PT-BR` **Tradução PT-BR 100% Completa!** | Compatível com a tradução PT-BR completa da ISO de GameCube. ([Link PT-BR](https://github.com/chrissotraidis/sunpad/releases)) |
 | **Super Smash Bros. Ultimate** | [**Super Smash Bros. Ultimate Recompiled (OpenSmash / ssbu-recomp)**](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | `Nintendo Switch` | `Mod PT-BR` **Mod PT-BR Completo (Menus, Textos e Dublagem do Narrador!)** | Compatível com o mod 'SSBU Traduzido pra PT-BR' e mod 'Brazilian Dub (Dublagem PT-BR)' no GameBanana. Menus e voz do narrador 100% em português! ([Link PT-BR](https://gamebanana.com/mods/402324)) |
 | **Super Smash Bros. Ultimate (HDR)** | [**HewDraw Remix / Smash Ultimate HDR (Standalone PC)**](https://github.com/HDR-Development/HDR-Releases) | `Nintendo Switch` | `Mod PT-BR` **Compatível com mods PT-BR via Arcropolis** | Overhaul competitivo standalone de Smash Ultimate para PC com rollback netcode, wavedash e física personalizada. |
