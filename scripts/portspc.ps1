@@ -105,42 +105,63 @@ function Install-Port {
     }
 
     $ApiUrl = "https://api.github.com/repos/$($Item.github_repo)/releases/latest"
+    $ListUrl = "https://api.github.com/repos/$($Item.github_repo)/releases?per_page=15"
     Write-Host "Consultando ultima versao no GitHub ($($Item.github_repo))..." -ForegroundColor Cyan
 
+    $Headers = @{ "User-Agent" = "PortsPC-Installer/2.0" }
+    $SkipCheck = "\.(sha256|sig|txt|json|xml|md)$"
+    $SkipNonWin = "(linux|macos|osx|darwin|android|steamos|steamdeck|source|src|pdb|syms|debug|symbols|\.sha256$|\.sig$|\.txt$|\.json$|\.xml$|\.md$|\.apk$|\.ipa$|\.dmg$|\.appimage$|\.deb$|\.rpm$|\.nro$|\.app\.zip$)"
+
+    function Find-RelAsset($Rel, $Pattern, $ExcludeNonWin) {
+        if (-not $Rel -or -not $Rel.assets) { return $null }
+        foreach ($a in $Rel.assets) {
+            if ($a.name -match $SkipCheck) { continue }
+            if ($ExcludeNonWin -and ($a.name -match $SkipNonWin)) { continue }
+            if ($a.name -match $Pattern) { return $a }
+        }
+        return $null
+    }
+
+    $Release = $null
+    $RecentReleases = $null
+    $Asset = $null
+    $RegexPattern = if ($Item.asset_regex) { $Item.asset_regex } else { ".*(win|windows|win64|win32|x64|msvc).*\.(zip|7z|exe|msi)$" }
+
     try {
-        $Headers = @{ "User-Agent" = "PortsPC-Installer/2.0" }
-        $Release = Invoke-RestMethod -Uri $ApiUrl -Headers $Headers -Method Get
-    } catch {
-        Write-Host "[AVISO] Nao foi possivel obter release via /releases/latest. Tentando lista de releases..." -ForegroundColor Yellow
+        $LatestRel = Invoke-RestMethod -Uri $ApiUrl -Headers $Headers -Method Get
+        $Asset = Find-RelAsset $LatestRel $RegexPattern $false
+        if ($Asset) { $Release = $LatestRel }
+    } catch { $LatestRel = $null }
+
+    if (-not $Asset) {
+        Write-Host "[INFO] Buscando build Windows nas releases e pre-releases recentes..." -ForegroundColor Yellow
         try {
-            $ReleasesList = Invoke-RestMethod -Uri "https://api.github.com/repos/$($Item.github_repo)/releases" -Headers $Headers -Method Get
-            if ($ReleasesList -and $ReleasesList.Count -gt 0) {
-                $Release = $ReleasesList[0]
-            } else {
-                Write-Host "[INFO] Este projeto ainda nao possui binarios pre-compilados na aba Releases ou distribui pelo site oficial." -ForegroundColor Yellow
-                Write-Host "Abrindo pagina oficial no navegador: $($Item.website)" -ForegroundColor Cyan
-                Start-Process $Item.website
-                return
+            $RecentReleases = Invoke-RestMethod -Uri $ListUrl -Headers $Headers -Method Get
+            foreach ($r in $RecentReleases) {
+                if ($r.draft) { continue }
+                $Asset = Find-RelAsset $r $RegexPattern $false
+                if ($Asset) { $Release = $r; break }
             }
-        } catch {
-            Write-Host "[ERRO] Falha ao consultar a API do GitHub. Abrindo pagina oficial: $($Item.website)" -ForegroundColor Red
-            Start-Process $Item.website
-            return
+        } catch { }
+    }
+
+    $WinFallback = ".*(win|windows|win64|win32|x64|msvc).*\.(zip|7z|exe|msi)$"
+    if (-not $Asset -and $LatestRel) {
+        $Asset = Find-RelAsset $LatestRel $WinFallback $true
+        if ($Asset) { $Release = $LatestRel }
+    }
+    if (-not $Asset -and $RecentReleases) {
+        foreach ($r in $RecentReleases) {
+            if ($r.draft) { continue }
+            $Asset = Find-RelAsset $r $WinFallback $true
+            if ($Asset) { $Release = $r; break }
         }
     }
 
-    $Asset = $Release.assets | Where-Object { $_.name -match $Item.asset_regex } | Select-Object -First 1
     if (-not $Asset) {
-        $Asset = $Release.assets | Where-Object { $_.name -match "(win|windows|x64|msvc).*\.(zip|7z|exe|msi)$" } | Select-Object -First 1
-    }
-    if (-not $Asset) {
-        $Asset = $Release.assets | Where-Object { $_.name -match "\.(zip|7z)$" } | Select-Object -First 1
-    }
-
-    if (-not $Asset) {
-        Write-Host "[AVISO] Nenhum arquivo .zip/.exe automatico identificado na release $($Release.tag_name)." -ForegroundColor Yellow
-        Write-Host "Abrindo a pagina de Releases no navegador para escolha manual..." -ForegroundColor Cyan
-        Start-Process $Release.html_url
+        Write-Host "[INFO] Este projeto nao possui build Windows pronta nas releases recentes do GitHub ou distribui pelo site oficial." -ForegroundColor Yellow
+        Write-Host "Abrindo pagina oficial no navegador: $($Item.website)" -ForegroundColor Cyan
+        Start-Process $Item.website
         return
     }
 

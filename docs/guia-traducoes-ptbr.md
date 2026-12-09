@@ -21,11 +21,11 @@ Estes projetos já trazem **Português Brasileiro** (muitos inclusive com **Dubl
 
 | Jogo / Projeto | O que está em PT-BR? | Como ativar |
 | :--- | :--- | :--- |
-| **God of War III Remastered (`gow3_pc`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Use o dump da edição brasileira/latina (`CUSA01623`). O idioma já inicia em PT-BR nativamente! |
+| **God of War III Remastered (`GOW3rehooked` / `SpartanPort`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Use o dump da edição brasileira/latina (`CUSA01623`). O idioma já inicia em PT-BR nativamente! |
 | **Shadow of the Colossus Remake (`ShadowOfTheColossus-PC`)** | Legendas PT-BR **Legendas e Menus Oficiais em PT-BR** | Já incluso nativamente nos arquivos do Remake (`CUSA08809`). |
-| **Bloodborne (`bloodborne_pc`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Já incluso nativamente no dump de *Bloodborne GOTY* (`CUSA03173` / `CUSA00900`). |
+| **Bloodborne (`bloodborne_pc` / `LanternEngine`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Já incluso nativamente no dump de *Bloodborne GOTY* (`CUSA03173` / `CUSA00900`). |
 | **MediEvil Remake (`medievil_2019_pc_port`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas PT-BR** | Já incluso nativamente nos arquivos do jogo. |
-| **Forza Horizon 1 (`pinyon-shift` / `FH1-ReImagined`) & Forza Horizon 2 (`fh2-recompiled`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Já incluso no disco original de Xbox 360. |
+| **Forza Horizon 1 (`pinyon-shift` / `FH1-ReImagined`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas e Menus PT-BR** | Já incluso no disco original de Xbox 360. |
 | **Gears of War: Judgment (`gears-judgement-recomp`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas PT-BR** | Já incluso no disco original de Xbox 360. |
 | **Viva Piñata: Trouble in Paradise (`TiP-Recomp`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Textos PT-BR** | Já incluso no disco original de Xbox 360. |
 | **Jak and Daxter 1, Jak II e Jak 3 (`OpenGOAL`)** | Legendas PT-BR **Menus, Diálogos e Legendas 100% em PT-BR** | No menu de opções do jogo no **OpenGOAL**, mude o idioma de texto/legenda para **Português (Brasil)**. |
@@ -70,11 +70,11 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 * **Super Mario Galaxy (`Nebula`) & Mario Kart Wii (`WiiCompiled`):** Compatíveis com as traduções PT-BR de Wii dos grupos *Brazilian Warriors / Nintendo BR* e *Guilherme Dias* (*João13 Traduções*).
 * **Super Mario Sunshine (`sms-pc-port`):** Compatível com a tradução PT-BR de GameCube (geralmente selecionando o idioma Espanhol nas opções do jogo após aplicar o patch).
 
-### E. Super Smash Bros. Ultimate no PC (`ssbu-recomp` / `WindowSmash` / `smash-ultimate-hdr`)
+### E. Super Smash Bros. Ultimate no PC (`OpenSmash-Ultimate` / `smash-ultimate-hdr`)
 * **Tradução Completa de Menus e Regras:** Baixe o mod [**SSBU Traduzido pra PT-BR** no GameBanana (#402324)](https://gamebanana.com/mods/402324). Esse mod substitui as mensagens do sistema, nomes de golpes, regras de torneio, espíritos e modo aventura para o Português do Brasil.
 * **Dublagem Oficial do Narrador e Personagens:** Baixe o mod [**Brazilian Dub (Dublagem PT-BR)** no GameBanana (#58580)](https://gamebanana.com/sounds/58580). Ele insere os áudios e anúncios do Narrador em português ao selecionar lutadores e nas telas de vitória!
 * **Como Instalar no PC:**
-  1. Extraia o conteúdo dos dois mods para a pasta de mods do seu port (ex: `ultimate/mods/` no standalone HDR ou na subpasta `mods/` do `ssbu-recomp`).
+  1. Extraia o conteúdo dos dois mods para a pasta de mods do seu port (ex: `ultimate/mods/` no standalone HDR ou na subpasta `mods/` do `OpenSmash-Ultimate`).
   2. Ao iniciar o jogo, ele carregará os assets em PT-BR automaticamente!
 * **Outros jogos da franquia Smash:**
   * **Super Smash Bros. Melee (`melee-pc` / `Melee Unlocked`):** Compatível com patches PT-BR aplicados na ISO `GALE01` de GameCube e pacotes de texturas personalizadas.
@@ -101,8 +101,8 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 
 ### A. Recompilações de PS2 (`PS2Recomp`) — *God of War 1 & 2, Shadow of the Colossus, Urban Reign, Burnout 3*
 Como os projetos baseados em `PS2Recomp` traduzem o executável principal (`SCUS`/`SLUS`) para C++ nativo, mas **carregam os arquivos de dados (`.PAK`, `.WAD`, `.DAT`, `.STR`) diretamente da ISO**:
-* **God of War 1 (`god-of-war-recomp`) & God of War II (`gow2-recomp`):** Você pode substituir os arquivos `GOW1.PAK` / `GOW2.PAK` (ou usar a ISO `SCUS-97399` / `SCUS-97481` modificada) pela **Tradução PT-BR v4.4 do OAleex Traduções** ou pela **Dublagem PT-BR da STR Brasil**!
-* **Burnout 3 (`burnout3-pc`), Urban Reign (`urban-reign-recomp`), Castlevania: Curse of Darkness (`noble-archimedes`) e Resident Evil Code: Veronica X (`recvx-decomp`):** Compatíveis com as ISOs traduzidas em PT-BR disponíveis no *João13 Traduções*, *Romhacking.net.br* e *Central de Traduções*.
+* **God of War 1 (`gow-native-pc`) & God of War II HD (`Gow2HD-Windows`):** Você pode usar a ISO/dump com a **Tradução PT-BR v4.4 do OAleex Traduções** ou a **Dublagem PT-BR da STR Brasil**!
+* **Burnout 3 (`Takedawn` / `burnout3-pc`), Urban Reign (`urban-reign-recomp`), Castlevania: Curse of Darkness (`noble-archimedes`) e Resident Evil Code: Veronica X (`recvx-enhanced-port`):** Compatíveis com as ISOs traduzidas em PT-BR disponíveis no *João13 Traduções*, *Romhacking.net.br* e *Central de Traduções*.
 
 ### B. Recompilações e Ports de PS1 (`PSXRecomp`, `SymphonyRecomp`, `REDRIVER2`, `Classic REbirth`)
 * **Castlevania: Symphony of the Night (`SymphonyRecomp`):** Aceita a imagem `.bin/.cue` americana (`SLUS-00067`) com as clássicas traduções e dublagens PT-BR aplicadas!

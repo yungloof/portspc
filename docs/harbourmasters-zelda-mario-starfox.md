@@ -20,7 +20,7 @@ Os projetos da equipe **HarbourMasters** são ports nativos de Nintendo 64 para 
 | Port | Jogo Original | ROM Necessária (Limpa) | Status PT-BR | Onde Baixar a Tradução PT-BR |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Ship of Harkinian](https://github.com/HarbourMasters/Shipwright/releases)** | *The Legend of Zelda: Ocarina of Time* | `USA v1.0` / `v1.1` / `v1.2` ou `PAL Debug MQ` (`.z64`) | `Patch PT-BR` **Mod `.o2r`/`.otr` Completo** | [GameBanana - SoH Translations](https://gamebanana.com/mods/cats/17165) |
-| **[2 Ship 2 Harkinian](https://github.com/HarbourMasters/2ship2harkinian/releases)** | *The Legend of Zelda: Majora's Mask* | `USA v1.0` (`baserom.us.rev0.z64`) | `Patch PT-BR` **Mod `.o2r`/`.otr` Completo** | [GameBanana - 2S2H Mods](https://gamebanana.com/games/20369) |
+| **[2 Ship 2 Harkinian](https://github.com/2ship2harkinian/2ship2harkinian/releases)** | *The Legend of Zelda: Majora's Mask* | `USA v1.0` (`baserom.us.rev0.z64`) | `Patch PT-BR` **Mod `.o2r`/`.otr` Completo** | [GameBanana - 2S2H Mods](https://gamebanana.com/games/20369) |
 | **[Starship](https://github.com/HarbourMasters/Starship/releases)** | *Star Fox 64* | `USA v1.1 (Rev A)` (`.z64`) | `Patch PT-BR` **Mod de Texto e Dublagem PT-BR** | [GameBanana - Starship Mods](https://gamebanana.com/games/21291) |
 | **[SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart/releases)** | *Mario Kart 64* | `USA v1.0` (`.z64`) | `Inglês / Arcade` **Mínimo de texto / Mods de UI** | [GameBanana - SpaghettiKart](https://gamebanana.com/games/21847) |
 | **[Ghostship](https://github.com/HarbourMasters/Ghostship/releases)** | *Super Mario 64* | `USA v1.0` (`baserom.us.z64`) | `Patch PT-BR` **Mods `.o2r`** *(ou use `sm64coopdx`)* | [GameBanana - Ghostship](https://gamebanana.com/games/21290) |
@@ -43,7 +43,7 @@ Os projetos da equipe **HarbourMasters** são ports nativos de Nintendo 64 para 
    - No jogo, pressione `Esc` (ou `F1`) para abrir a barra superior: em **Settings > Languages** (ou **Enhancements > Mods**), certifique-se de que o mod/idioma está ativo!
 
 ### 2. 2 Ship 2 Harkinian (*Zelda: Majora's Mask*)
-1. Baixe a versão Windows (`2Ship-*-Win64.zip`) em [HarbourMasters/2ship2harkinian Releases](https://github.com/HarbourMasters/2ship2harkinian/releases).
+1. Baixe a versão Windows (`2Ship-*-Win64.zip`) em [2ship2harkinian Releases](https://github.com/2ship2harkinian/2ship2harkinian/releases).
 2. Extraia em uma pasta e coloque sua ROM **USA v1.0** de *Majora's Mask* (SHA-1: `d6133ace5afaa0882cf214cf88daba39e266c078`).
 3. Execute o `2ship.exe` para gerar o arquivo `mm.o2r`.
 4. **Como deixar em PT-BR:**

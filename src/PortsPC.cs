@@ -1055,73 +1055,86 @@ namespace PortsPCLauncher {
             string targetDir = selectedGame.GetInstallDir();
 
             try {
+                if (string.IsNullOrWhiteSpace(selectedGame.github_repo) || !selectedGame.github_repo.Contains("/")) {
+                    progressStatus.Text = "Repositório GitHub não configurado. Abrindo página oficial...";
+                    Process.Start(selectedGame.website);
+                    btnInstall.IsEnabled = true;
+                    return;
+                }
+
                 ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12;
 
                 string apiUrl = string.Format("https://api.github.com/repos/{0}/releases/latest", selectedGame.github_repo);
                 var serializer = new JavaScriptSerializer();
-                Dictionary<string, object> release = null;
+                string regex = !string.IsNullOrWhiteSpace(selectedGame.asset_regex)
+                    ? selectedGame.asset_regex
+                    : ".*(win|windows|win64|win32|x64|msvc).*\\.(zip|7z|exe|msi)$";
+                string winFallbackRegex = ".*(win|windows|win64|win32|x64|msvc).*\\.(zip|7z|exe|msi)$";
+                string nonWinRejectRegex = "(linux|macos|osx|darwin|android|steamos|steamdeck|source|src|pdb|syms|debug|symbols|\\.sha256$|\\.sig$|\\.txt$|\\.json$|\\.xml$|\\.md$|\\.apk$|\\.ipa$|\\.dmg$|\\.appimage$|\\.deb$|\\.rpm$|\\.nro$|\\.app\\.zip$)";
+
+                Func<Dictionary<string, object>, string, bool, Dictionary<string, object>> findAsset = (relObj, pattern, excludeNonWin) => {
+                    if (relObj == null || !relObj.ContainsKey("assets")) return null;
+                    var relAssets = relObj["assets"] as System.Collections.ArrayList;
+                    if (relAssets == null) return null;
+                    foreach (Dictionary<string, object> asset in relAssets) {
+                        string aName = asset["name"].ToString();
+                        if (Regex.IsMatch(aName, "\\.(sha256|sig|txt|json|xml|md)$", RegexOptions.IgnoreCase)) continue;
+                        if (excludeNonWin && Regex.IsMatch(aName, nonWinRejectRegex, RegexOptions.IgnoreCase)) continue;
+                        if (Regex.IsMatch(aName, pattern, RegexOptions.IgnoreCase)) {
+                            return asset;
+                        }
+                    }
+                    return null;
+                };
+
+                Dictionary<string, object> latestRelease = null;
+                System.Collections.ArrayList recentReleases = null;
+                Dictionary<string, object> chosenAsset = null;
 
                 using (var web = new WebClient()) {
                     web.Headers["User-Agent"] = "PortsPC-Launcher";
-                    bool tryPreRelease = false;
                     try {
                         string json = await web.DownloadStringTaskAsync(apiUrl);
-                        release = serializer.Deserialize<Dictionary<string, object>>(json);
-                    } catch {
-                        tryPreRelease = true;
-                    }
-                    if (tryPreRelease) {
+                        latestRelease = serializer.Deserialize<Dictionary<string, object>>(json);
+                        chosenAsset = findAsset(latestRelease, regex, false);
+                    } catch { }
+
+                    if (chosenAsset == null) {
                         try {
-                            string preUrl = string.Format("https://api.github.com/repos/{0}/releases?per_page=1", selectedGame.github_repo);
-                            string preJson = await web.DownloadStringTaskAsync(preUrl);
-                            var preList = serializer.Deserialize<System.Collections.ArrayList>(preJson);
-                            if (preList != null && preList.Count > 0) {
-                                release = preList[0] as Dictionary<string, object>;
+                            string listUrl = string.Format("https://api.github.com/repos/{0}/releases?per_page=15", selectedGame.github_repo);
+                            string listJson = await web.DownloadStringTaskAsync(listUrl);
+                            recentReleases = serializer.Deserialize<System.Collections.ArrayList>(listJson);
+                            if (recentReleases != null) {
+                                foreach (Dictionary<string, object> relObj in recentReleases) {
+                                    bool isDraft = relObj.ContainsKey("draft") && Convert.ToBoolean(relObj["draft"]);
+                                    if (isDraft) continue;
+                                    chosenAsset = findAsset(relObj, regex, false);
+                                    if (chosenAsset != null) break;
+                                }
                             }
                         } catch { }
                     }
                 }
 
-                if (release == null || !release.ContainsKey("assets")) {
-                    progressStatus.Text = "Nenhuma release pronta identificada. Abrindo página oficial no navegador...";
-                    Process.Start(selectedGame.website);
-                    btnInstall.IsEnabled = true;
-                    return;
-                }
-
-                var assets = release["assets"] as System.Collections.ArrayList;
-                if (assets == null || assets.Count == 0) {
-                    progressStatus.Text = "Nenhum arquivo executável na release. Abrindo site oficial...";
-                    Process.Start(selectedGame.website);
-                    btnInstall.IsEnabled = true;
-                    return;
-                }
-
-                // Match asset by regex or fallback
-                Dictionary<string, object> chosenAsset = null;
-                string regex = selectedGame.asset_regex ?? ".*(win|windows|x64).*\\.(zip|7z|exe)$";
-
-                foreach (Dictionary<string, object> asset in assets) {
-                    string aName = asset["name"].ToString();
-                    if (Regex.IsMatch(aName, regex, RegexOptions.IgnoreCase)) {
-                        chosenAsset = asset;
-                        break;
-                    }
-                }
-
                 if (chosenAsset == null) {
-                    // Fallback to any win/zip
-                    foreach (Dictionary<string, object> asset in assets) {
-                        string aName = asset["name"].ToString();
-                        if (Regex.IsMatch(aName, ".*(win|windows|x64).*\\.(zip|7z)$", RegexOptions.IgnoreCase)) {
-                            chosenAsset = asset;
-                            break;
+                    if (latestRelease != null) {
+                        chosenAsset = findAsset(latestRelease, winFallbackRegex, true);
+                    }
+                    if (chosenAsset == null && recentReleases != null) {
+                        foreach (Dictionary<string, object> relObj in recentReleases) {
+                            bool isDraft = relObj.ContainsKey("draft") && Convert.ToBoolean(relObj["draft"]);
+                            if (isDraft) continue;
+                            chosenAsset = findAsset(relObj, winFallbackRegex, true);
+                            if (chosenAsset != null) break;
                         }
                     }
                 }
 
-                if (chosenAsset == null && assets.Count > 0) {
-                    chosenAsset = assets[0] as Dictionary<string, object>;
+                if (chosenAsset == null) {
+                    progressStatus.Text = "Nenhuma build Windows pronta identificada nas releases recentes. Abrindo página oficial...";
+                    Process.Start(selectedGame.website);
+                    btnInstall.IsEnabled = true;
+                    return;
                 }
 
                 if (chosenAsset == null) {
@@ -1179,31 +1192,31 @@ namespace PortsPCLauncher {
                         if (File.Exists(tempFile)) {
                             File.Delete(tempFile);
                         }
-
-                        // Create LEIAME-PTBR.txt
-                        string leiamePath = System.IO.Path.Combine(targetDir, "LEIAME-PTBR.txt");
-                        string leiame = string.Format(
-                            "======================================================================\r\n" +
-                            " {0} — Guia Rápido PortsPC\r\n" +
-                            "======================================================================\r\n\r\n" +
-                            "O QUE VOCÊ PRECISA PARA JOGAR:\r\n" +
-                            "{1}\r\n\r\n" +
-                            "STATUS DE TRADUÇÃO / DUBLAGEM PT-BR:\r\n" +
-                            "{2}\r\n\r\n" +
-                            "COMO ATIVAR O PORTUGUÊS BRASILEIRO:\r\n" +
-                            "{3}\r\n\r\n" +
-                            "LINK OFICIAL / MOD:\r\n" +
-                            "{4}\r\n\r\n" +
-                            "======================================================================\r\n",
-                            selectedGame.name,
-                            selectedGame.requires,
-                            selectedGame.ptbr_status,
-                            selectedGame.ptbr_details,
-                            selectedGame.ptbr_url ?? selectedGame.website
-                        );
-                        File.WriteAllText(leiamePath, leiame);
                     }));
                 }
+
+                // Create LEIAME-PTBR.txt for all downloaded packages
+                string leiamePath = System.IO.Path.Combine(targetDir, "LEIAME-PTBR.txt");
+                string leiame = string.Format(
+                    "======================================================================\r\n" +
+                    " {0} — Guia Rápido PortsPC\r\n" +
+                    "======================================================================\r\n\r\n" +
+                    "O QUE VOCÊ PRECISA PARA JOGAR:\r\n" +
+                    "{1}\r\n\r\n" +
+                    "STATUS DE TRADUÇÃO / DUBLAGEM PT-BR:\r\n" +
+                    "{2}\r\n\r\n" +
+                    "COMO ATIVAR O PORTUGUÊS BRASILEIRO:\r\n" +
+                    "{3}\r\n\r\n" +
+                    "LINK OFICIAL / MOD:\r\n" +
+                    "{4}\r\n\r\n" +
+                    "======================================================================\r\n",
+                    selectedGame.name,
+                    selectedGame.requires,
+                    selectedGame.ptbr_status,
+                    selectedGame.ptbr_details,
+                    selectedGame.ptbr_url ?? selectedGame.website
+                );
+                File.WriteAllText(leiamePath, leiame);
 
                 progressBar.IsIndeterminate = false;
                 progressBar.Value = 100;
