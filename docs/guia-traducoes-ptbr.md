@@ -31,7 +31,7 @@ Estes projetos já trazem **Português Brasileiro** (muitos inclusive com **Dubl
 | **Jak and Daxter 1, Jak II e Jak 3 (`OpenGOAL`)** | Legendas PT-BR **Menus, Diálogos e Legendas 100% em PT-BR** | No menu de opções do jogo no **OpenGOAL**, mude o idioma de texto/legenda para **Português (Brasil)**. |
 | **Silent Hill 2 (`Enhanced Edition`)** | Legendas PT-BR **Menus, Cartas, Enigmas e Legendas 100% em PT-BR** | Durante o instalador oficial (`SH2EE Setup`), marque o pacote de idioma **Brazilian Portuguese**. |
 | **The Legend of Dragoon (`Severed Chains`)** | Legendas PT-BR **Tradução PT-BR Completa (+ Projeto de Dublagem)** | Parceria oficial com a equipe brasileira **Projeto Dragoon** (`projeto-dragoon.com.br`). |
-| **Crash of the Titans (`MojoRecomp`)** | Legendas PT-BR **Menus e Legendas 100% em PT-BR** | Criado pelo próprio tradutor brasileiro **OAleex**, com suporte nativo à sua tradução PT-BR! |
+| **Crash of the Titans (`MojoRecomp`, arquivado)** | Legendas PT-BR **Menus e Legendas 100% em PT-BR** | Criado pelo tradutor brasileiro **OAleex**, com a tradução PT-BR embutida. O projeto foi arquivado na release v1.1.0; o port ativo do catálogo é o `crashott-pc`. |
 | **Diablo 1 + Hellfire (`DevilutionX`)** | Legendas PT-BR **100% em PT-BR** (+ pacote de dublagem PT-BR opcional) | Selecione `Português (Brasil)` em *Settings > Language*. |
 | **AM2R (Another Metroid 2 Remake)** | Legendas PT-BR **Menus e Logs 100% em PT-BR** | Selecione `Português` nas opções de idioma do jogo. |
 | **OpenRCT2 / OpenTTD / CorsixTH / fheroes2 / VCMI** | Legendas PT-BR **100% em PT-BR** | Selecione `Portuguese (Brazilian)` nas opções do launcher/jogo. |
@@ -39,6 +39,10 @@ Estes projetos já trazem **Português Brasileiro** (muitos inclusive com **Dubl
 | **Disney's Hercules (`hercules-recompiled`)** | `Dublado PT-BR` **Dublagem Clássica Oficial da Disney em PT-BR!** | Use a imagem de disco do CD original brasileiro de Hércules. O port carrega o áudio em português dos dubladores do filme automaticamente! |
 | **The Simpsons: Hit & Run (Donut Team / PC)** | `Dublado PT-BR` **Dublagem dos Simpsons em PT-BR + Textos** | Baixe o pacote de dublagem brasileira e ative no **Lucas' Simpsons Hit & Run Mod Launcher**. |
 | **International Superstar Soccer Deluxe (`issd-native`)** | `Dublado PT-BR` **Narração Brasileira Clássica (Ronaldinho 97!)** | Roda nativamente com a ROM modificada do Campeonato Brasileiro / Ronaldinho 97! |
+| **The Last of Us Remastered (`tlou-remastered-pc`)** | `Dublado PT-BR` **Dublagem Oficial Brasileira + Legendas** | Use o dump da versão americana/brasileira de PS4. |
+| **inFAMOUS First Light (`infamous-first-light-pc`)** | `Dublado PT-BR` **Dublagem e Textos Oficiais em PT-BR** | Use o dump da versão americana/brasileira de PS4. |
+| **Mortal Kombat Komplete Edition (`mk9-lauta`)** | Legendas PT-BR **Legendas e Menus Oficiais (áudio em inglês)** | Presente no lançamento brasileiro de Xbox 360; algumas cópias europeias podem não ter PT-BR. |
+| **Soul Sacrifice Delta (`ss-delta`)** | Legendas PT-BR **Textos e Legendas Oficiais** | Use o dump americano (`PCSA00152`); a versão europeia não tem português. |
 
 ---
 
@@ -70,11 +74,11 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 * **Super Mario Galaxy (`Nebula`) & Mario Kart Wii (`WiiCompiled`):** Compatíveis com as traduções PT-BR de Wii dos grupos *Brazilian Warriors / Nintendo BR* e *Guilherme Dias* (*João13 Traduções*).
 * **Super Mario Sunshine (`sms-pc-port`):** Compatível com a tradução PT-BR de GameCube (geralmente selecionando o idioma Espanhol nas opções do jogo após aplicar o patch).
 
-### E. Super Smash Bros. Ultimate no PC (`OpenSmash-Ultimate` / `smash-ultimate-hdr`)
+### E. Super Smash Bros. Ultimate no PC (`OpenSmash-Ultimate`)
 * **Tradução Completa de Menus e Regras:** Baixe o mod [**SSBU Traduzido pra PT-BR** no GameBanana (#402324)](https://gamebanana.com/mods/402324). Esse mod substitui as mensagens do sistema, nomes de golpes, regras de torneio, espíritos e modo aventura para o Português do Brasil.
 * **Dublagem Oficial do Narrador e Personagens:** Baixe o mod [**Brazilian Dub (Dublagem PT-BR)** no GameBanana (#58580)](https://gamebanana.com/sounds/58580). Ele insere os áudios e anúncios do Narrador em português ao selecionar lutadores e nas telas de vitória!
 * **Como Instalar no PC:**
-  1. Extraia o conteúdo dos dois mods para a pasta de mods do seu port (ex: `ultimate/mods/` no standalone HDR ou na subpasta `mods/` do `OpenSmash-Ultimate`).
+  1. Extraia o conteúdo dos dois mods para a subpasta `mods/` do `OpenSmash-Ultimate`.
   2. Ao iniciar o jogo, ele carregará os assets em PT-BR automaticamente!
 * **Outros jogos da franquia Smash:**
   * **Super Smash Bros. Melee (`melee-pc` / `Melee Unlocked`):** Compatível com patches PT-BR aplicados na ISO `GALE01` de GameCube e pacotes de texturas personalizadas.
@@ -97,11 +101,21 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 * Extraia o mod de tradução PT-BR da **PKG Traduções** (e opcionalmente o mod de 60 FPS) dentro da pasta `mods/` do diretório do jogo (ex.: `mods/Traducao PT-BR/romfs/`).
 * Abra o `ForgottenLandLauncher.exe`, acesse a aba **Settings** para ativar os mods e definir a ordem de prioridade, e clique em **Play**.
 
+### H. Novos Ports com Tradução PT-BR de Fãs (dezembro de 2026)
+* **Pokémon Legends: Z-A (`PokeZ-ARecomp`):** tradução da [Steins;Traduções v0.3.0](https://joao13traducoes.com/2025/10/ns-pokemon-legends-z-a-steins-traducoes/) (textos 100%, gráficos cerca de 90%), para o jogo com a atualização 2.0.1.
+* **Pokémon Brilliant Diamond (`strahlender-xnu`):** tradução completa de [Doug-metria](https://github.com/Doug-metria/pokemon-bdsp-traducao-ptbr), feita para o port de PC de BDSP em Unity; compatibilidade com o Strahlender não confirmada.
+* **Gears of War 2 (`gears-of-war-2-pc-port`):** tradução da SpeedVash Traduções (v13A) e o projeto [Gears2-PTBR](https://github.com/Gears2-PTBR/Gears2-PTBR), feito para o COGBox (GitLab), com vozes geradas por IA.
+* **TimeSplitters: Future Perfect (`timesplitters-future-perfect-pc`):** [tradução de LoTSant](https://www.romhacking.net.br/index.php?topic=3265.0) (textos 94%), adaptada para este port no GameBanana (mod 741842).
+* **Monster Hunter Portable 3rd HD (`Yakumo`):** [patch de fãs rafsiq v1.1](https://github.com/rafsiq/monster-hunter-portable-3rd-ptbr), aplicado sobre a tradução inglesa da Team Maverick One.
+* **Xenoblade Chronicles DE (`Monado-Reborn`):** tradução de fãs Mafra v0.6.0a, com o epílogo Future Connected.
+* **Super Mario Sunshine (`sms-launcher`):** o próprio launcher oferece *Português (Brasil)* com a tradução de fãs da TraducoesPKG (parcial).
+* **Atenção ao português de Portugal:** *WipEout Omega Collection*, *Sly 2 & 3* e *Resistance 2* só têm PT-PT oficial, não PT-BR.
+
 ## 3. Como Usar ISOs e ROMs Traduzidas no PS2, PS1 e SNES
 
 ### A. Recompilações de PS2 (`PS2Recomp`) — *God of War 1 & 2, Shadow of the Colossus, Urban Reign, Burnout 3*
 Como os projetos baseados em `PS2Recomp` traduzem o executável principal (`SCUS`/`SLUS`) para C++ nativo, mas **carregam os arquivos de dados (`.PAK`, `.WAD`, `.DAT`, `.STR`) diretamente da ISO**:
-* **God of War 1 (`gow-native-pc`) & God of War II HD (`Gow2HD-Windows`):** Você pode usar a ISO/dump com a **Tradução PT-BR v4.4 do OAleex Traduções** ou a **Dublagem PT-BR da STR Brasil**!
+* **God of War 1 (`gow-native-pc`, ISO de PS2):** Você pode usar a ISO com a **Tradução PT-BR v4.4 do OAleex Traduções** ou a **Dublagem PT-BR da STR Brasil**. O **GOWC-PC** (`Supermedo/gowc-pc`, God of War 1 e 2 da coletânea de PS3) usa o disco americano de PS3, e esses patches de PS2 não se aplicam a ele.
 * **Burnout 3 (`Takedawn` / `burnout3-pc`), Urban Reign (`urban-reign-recomp`), Castlevania: Curse of Darkness (`noble-archimedes`) e Resident Evil Code: Veronica X (`recvx-enhanced-port`):** Compatíveis com as ISOs traduzidas em PT-BR disponíveis no *João13 Traduções*, *Romhacking.net.br* e *Central de Traduções*.
 
 ### B. Recompilações e Ports de PS1 (`PSXRecomp`, `SymphonyRecomp`, `REDRIVER2`, `Classic REbirth`)
@@ -119,4 +133,4 @@ Como os projetos baseados em `PS2Recomp` traduzem o executável principal (`SCUS
 * [**GameBanana**](https://gamebanana.com/) — Principal hub de mods `.otr`, `.o2r` e `.nrm` para ports de N64, Xbox 360 e Sonic.
 * [**Fórum Unificado de Romhacking e Tradução (FURT / Romhacking.net.br)**](https://www.romhacking.net.br/) — Maior arquivo histórico de patches `.ips`, `.bps` e `.xdelta` para ROMs e ISOs no Brasil.
 * [**Central de Traduções**](https://www.centraldetraducoes.net.br/) & [**Tribo Gamer**](https://tribogamer.com/traducoes/) — Principais portais para traduções de PC, PS2, PS3, Xbox 360 e GameCube.
-* [**OAleex Traduções**](https://oaleex.blogspot.com/) — Referência em traduções de *God of War 1 & 2*, *Crash* e criador do *MojoRecomp*.
+* [**OAleex Traduções** (perfil no GitHub)](https://github.com/OAleex) — Referência em traduções de *God of War 1 & 2*, *Crash* e criador do *MojoRecomp* e do *OpenShao*. O antigo blog do OAleex saiu do ar.

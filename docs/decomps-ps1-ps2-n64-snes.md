@@ -30,6 +30,11 @@ Estes projetos são frutos de engenharia reversa completa (descompilação manua
 | **[RSDKv3 (Sonic CD Restored)](https://github.com/RSDKModding/RSDKv3-Decompilation/releases)** | *Sonic CD (2011)* | Mobile/PC | Windows, Linux, Android | `Patch PT-BR` **Mod Completo PT-BR** | Requer `Data.rsdk`; suporta mods PT-BR na pasta `mods/` |
 | **[Open Nectar (`projectPiki`)](https://github.com/projectPiki/pikmin)** | *Pikmin* | GameCube | Windows, Linux | `Inglês / Arcade` **WIP (Decomp 100%)** | Port nativo experimental a partir da ISO USA de GameCube |
 | **[Dusk (`zeldaret/tp`)](https://github.com/zeldaret/tp)** | *Zelda: Twilight Princess* | GameCube | Windows, Linux | `Mod / Patch PT-BR` **Compatível com `.bmg` PT-BR de GC** | Decomp 100% concluída; port nativo lê os arquivos de mensagem `.bmg` extraídos da ISO |
+| **[sms-launcher](https://github.com/chasem-dev/sms-launcher/releases)** | *Super Mario Sunshine* | GameCube | Windows, Linux, macOS | `Patch PT-BR` **Opção PT-BR no launcher** | Compila o port da descompilação a partir do seu disco `GMSE01`; tradução de fãs da TraducoesPKG (parcial). |
+| **[paper-cut](https://github.com/LLCOOLT/paper-cut/releases)** | *Paper Mario: The Thousand-Year Door* | GameCube | Windows, Linux, macOS | `Patch PT-BR` **Tradução de fãs** | Constrói a descompilação de TTYD sobre a camada Aurora; [tradução SBraz Gamer](https://www.romhacking.net.br/index.php?topic=1459.0). |
+| **[orre-launcher](https://github.com/chasem-dev/orre-launcher/releases)** | *Pokémon Colosseum* (e *XD*) | GameCube | Windows, Linux, macOS | `Inglês / Arcade` **Em inglês** | Compila o port a partir da descompilação pkmn-colosseum e do seu disco `GC6E01`. |
+| **[lain-psx-decompiled](https://github.com/Y0oshi/lain-psx-decompiled/releases)** | *Serial Experiments Lain* | PlayStation 1 | Windows, Linux, macOS | `Inglês / Arcade` **Japonês** | Descompilação byte-matching com cliente nativo; PT-BR só existe no remake web de fãs. |
+| **[pokeplatinum](https://github.com/cybervisi0n/pokeplatinum/releases)** | *Pokémon Platinum* | Nintendo DS | Windows, Linux | `Patch PT-BR` **Tradução de fãs E4T** | Port experimental baseado na descompilação pret; [tradução E4T v1.2.0](https://joao13traducoes.com/2021/11/nds-pokemon-platinum-version-e4t/) para a ROM USA. |
 
 ---
 
