@@ -43,6 +43,12 @@ Estes projetos já trazem **Português Brasileiro** (muitos inclusive com **Dubl
 | **inFAMOUS First Light (`infamous-first-light-pc`)** | `Dublado PT-BR` **Dublagem e Textos Oficiais em PT-BR** | Use o dump da versão americana/brasileira de PS4. |
 | **Mortal Kombat Komplete Edition (`mk9-lauta`)** | Legendas PT-BR **Legendas e Menus Oficiais (áudio em inglês)** | Presente no lançamento brasileiro de Xbox 360; algumas cópias europeias podem não ter PT-BR. |
 | **Soul Sacrifice Delta (`ss-delta`)** | Legendas PT-BR **Textos e Legendas Oficiais** | Use o dump americano (`PCSA00152`); a versão europeia não tem português. |
+| **Orbitals (`OrbitalsPCRecomp`)** | `Dublado PT-BR` **Dublagem e Textos Oficiais em PT-BR** | Oficial no jogo de Switch 2; escolha *Portuguese* nas configurações do port (ou `language=17` no `.ini`). |
+| **Yoshi and the Mysterious Book (`YATMB`)** | Legendas PT-BR **Textos Oficiais em PT-BR** | Segue o idioma do sistema ou use `lang = pt-BR` na seção `[language]` do `yatmb.ini`. |
+| **Donkey Kong Country Returns HD (`Unbarreled`)** | Legendas PT-BR **Textos Oficiais (update 1.1.0)** | Use os arquivos `exefs`/`romfs` da versão 1.1.0 e escolha *Português (Brasil)* no port; com a 1.0.0 o texto fica em inglês. |
+| **Diablo III: Reaper of Souls UEE (`SanctuaryPort`)** | `Dublado PT-BR` **Dublagem e Textos Oficiais em PT-BR** | Use o dump brasileiro de PS4 (`CUSA00243`); o americano (`CUSA00242`) não tem português. |
+| **Xenogears (`xenogears-ex-machina`)** | Legendas PT-BR **Texto em PT-BR embutido no port** | Troque o idioma nas opções do port a qualquer momento; não precisa de ISO traduzida. |
+| **Midnight Club 3: DUB Edition Remix (`mc3port`)** | Legendas PT-BR **Tradução de fã (refresh) integrada** | Escolha *Português (Brasil)* em *Game language*; o port gera os arquivos traduzidos a partir do seu disco. |
 
 ---
 
@@ -78,7 +84,7 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 * **Tradução Completa de Menus e Regras:** Baixe o mod [**SSBU Traduzido pra PT-BR** no GameBanana (#402324)](https://gamebanana.com/mods/402324). Esse mod substitui as mensagens do sistema, nomes de golpes, regras de torneio, espíritos e modo aventura para o Português do Brasil.
 * **Dublagem Oficial do Narrador e Personagens:** Baixe o mod [**Brazilian Dub (Dublagem PT-BR)** no GameBanana (#58580)](https://gamebanana.com/sounds/58580). Ele insere os áudios e anúncios do Narrador em português ao selecionar lutadores e nas telas de vitória!
 * **Como Instalar no PC:**
-  1. Extraia o conteúdo dos dois mods para a subpasta `mods/` do `OpenSmash-Ultimate`.
+  1. No launcher do `OpenSmash-Ultimate`, abra a aba **Mods** e instale os dois `.zip` baixados do GameBanana (o runtime já inclui o ARCropolis). O jogo precisa estar no update 13.0.5.
   2. Ao iniciar o jogo, ele carregará os assets em PT-BR automaticamente!
 * **Outros jogos da franquia Smash:**
   * **Super Smash Bros. Melee (`melee-pc` / `Melee Unlocked`):** Compatível com patches PT-BR aplicados na ISO `GALE01` de GameCube e pacotes de texturas personalizadas.
@@ -109,7 +115,11 @@ Os projetos baseados no `N64Recomp` suportam mods nativos no formato **`.nrm`** 
 * **Monster Hunter Portable 3rd HD (`Yakumo`):** [patch de fãs rafsiq v1.1](https://github.com/rafsiq/monster-hunter-portable-3rd-ptbr), aplicado sobre a tradução inglesa da Team Maverick One.
 * **Xenoblade Chronicles DE (`Monado-Reborn`):** tradução de fãs Mafra v0.6.0a, com o epílogo Future Connected.
 * **Super Mario Sunshine (`sms-launcher`):** o próprio launcher oferece *Português (Brasil)* com a tradução de fãs da TraducoesPKG (parcial).
-* **Atenção ao português de Portugal:** *WipEout Omega Collection*, *Sly 2 & 3* e *Resistance 2* só têm PT-PT oficial, não PT-BR.
+* **Castlevania: Dawn of Sorrow (`cdos-nintendods-recomp`):** o port aceita, com autorização, a [tradução v1.1 de Solid One e equipe](https://github.com/leomontenegro6/cdos-traducao-ptbr/releases), importada em *F1 > Mods*.
+* **Banjo-Tooie Recompiled:** prévia v0.2.4 da [tradução de Ricecgames](https://github.com/ricecgames/banjo-tooie-recompiled-ptbr/releases) como mod `.nrm`, usada com a ROM USA original.
+* **Paper Mario: The Origami King (`origamirecomp`) e Tokyo Mirage Sessions #FE Encore (`TMSRecomp`):** traduções de fãs da Traduções PKG em formato RomFS, para o menu de mods dos ports; compatibilidade com a versão exigida por cada port não confirmada.
+* **Patches de ISO ainda não testados nos ports novos:** GTA San Andreas PS2 (Eleiam/Tribo Gamer), Rule of Rose (Os Aristocratas do Giz Vermelho), Persona 4 (Daniel Pereira, Marcelo Gouvêa e equipe), GTA IV de Xbox 360 (GameVicio, Alex666 e Spektroos), Valkyrie Profile 2 (trulio2 e SpeedVash), Gran Turismo 1 (Heero-Yui, parcial) e Xenogears no Weltall (jdomingos). Os ports conferem o executável original, então a imagem traduzida pode ser recusada.
+* **Atenção ao português de Portugal:** *WipEout Omega Collection*, *Sly 2 & 3*, *Resistance 2*, *MotorStorm: Pacific Rift* e *Luigi's Mansion 2 HD* só têm PT-PT oficial, não PT-BR.
 
 ## 3. Como Usar ISOs e ROMs Traduzidas no PS2, PS1 e SNES
 
